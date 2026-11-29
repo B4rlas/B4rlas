@@ -16,27 +16,27 @@ Designing interfaces and building things with code.
 
 </div>
 
-## About
+
 
 Developer from Türkiye, focused on interface design,
 Lua development and custom UI libraries.
 
 I enjoy creating clean, polished and functional interfaces.
 
-## Selected Projects
+
 
 | Project | Description |
 | :--- | :--- |
 | [Neverlose](https://github.com/B4rlas/Neverlose) | Roblox UI library |
 | [Millionware](https://github.com/B4rlas/roblox-millionware-ui-libary-) | Custom interface library |
 
-## Technologies
+
 
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,lua,java&theme=dark" />
 </p>
 
-## GitHub Activity
+
 
 <div align="center">
 
