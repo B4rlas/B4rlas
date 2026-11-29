@@ -1,41 +1,51 @@
-# Barlas
+<div align="center">
 
-**UI Designer & Lua Developer**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:152238,100:263d63&height=200&section=header&text=Barlas&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=fadeIn"/>
 
-I design and develop user interfaces, UI libraries and
-visual components, mainly for Roblox.
+<a href="https://github.com/B4rlas">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=8BA4D6&center=true&vCenter=true&width=500&lines=UI+Designer;Lua+Developer;Roblox+Interfaces" alt="Typing SVG"/>
+</a>
 
-Based in Türkiye.
+Designing interfaces and building things with code.
 
-[YouTube](https://www.youtube.com/@b5rlas) · [Discord](https://discord.gg/3egKrJPHNg)
+<a href="https://www.youtube.com/@b5rlas">YouTube</a>
+&nbsp;·&nbsp;
+<a href="https://discord.gg/3egKrJPHNg">Discord</a>
 
----
+<br><br>
 
-### Selected Projects
+</div>
+
+## About
+
+Developer from Türkiye, focused on interface design,
+Lua development and custom UI libraries.
+
+I enjoy creating clean, polished and functional interfaces.
+
+## Selected Projects
 
 | Project | Description |
 | :--- | :--- |
 | [Neverlose](https://github.com/B4rlas/Neverlose) | Roblox UI library |
-| [Millionware](https://github.com/B4rlas/roblox-millionware-ui-libary-) | Lua-based interface library |
-| [A4R4L](https://github.com/B4rlas/A4R4L) | UI resources, fonts and icons |
-| [Rifk7](https://github.com/B4rlas/Rifk7ForRoblox) | Roblox interface project |
+| [Millionware](https://github.com/B4rlas/roblox-millionware-ui-libary-) | Custom interface library |
 
-### Languages
+## Technologies
 
 <p>
-  <a href="https://www.lua.org/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" width="32" height="32" alt="Lua"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://isocpp.org/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.java.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="32" height="32" alt="Java"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=cpp,lua,java&theme=dark" />
 </p>
 
----
+## GitHub Activity
 
-<sub>UI Design / Development · B4rlas</sub>
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=B4rlas&bg_color=0d1117&color=8ba4d6&line=5878b5&point=c1d1ed&area=true&hide_border=true&hide_title=true"/>
+
+</div>
+
+<div align="center">
+  <sub>Design · Development · Creativity</sub>
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:152238,100:263d63&height=100&section=footer"/>
