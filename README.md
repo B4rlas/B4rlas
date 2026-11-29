@@ -40,7 +40,7 @@ I enjoy creating clean, polished and functional interfaces.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=B4rlas&bg_color=0d1117&color=8ba4d6&line=5878b5&point=c1d1ed&area=true&hide_border=true&hide_title=true"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=B4rlas&bg_color=0d1117&color=8ba4d6&line=5878b5&point=c1d1ed&area=true&hide_border=true&hide_title=true" alt="GitHub Activity"/>
 
 </div>
 
