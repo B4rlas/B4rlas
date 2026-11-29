@@ -1,33 +1,41 @@
-<h1 align="center">Hi 👋, I'm Barlas</h1>
-<h3 align="center">A passionate frontend developer from Turkiye</h3>
+# Barlas
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=b4rlas&label=Profile%20views&color=0e75b6&style=flat" alt="b4rlas" />
+**UI Designer & Lua Developer**
+
+I design and develop user interfaces, UI libraries and
+visual components, mainly for Roblox.
+
+Based in Türkiye.
+
+[YouTube](https://www.youtube.com/@b5rlas) · [Discord](https://discord.gg/3egKrJPHNg)
+
+---
+
+### Selected Projects
+
+| Project | Description |
+| :--- | :--- |
+| [Neverlose](https://github.com/B4rlas/Neverlose) | Roblox UI library |
+| [Millionware](https://github.com/B4rlas/roblox-millionware-ui-libary-) | Lua-based interface library |
+| [A4R4L](https://github.com/B4rlas/A4R4L) | UI resources, fonts and icons |
+| [Rifk7](https://github.com/B4rlas/Rifk7ForRoblox) | Roblox interface project |
+
+### Languages
+
+<p>
+  <a href="https://www.lua.org/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" width="32" height="32" alt="Lua"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://isocpp.org/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="32" height="32" alt="C++"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.java.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="32" height="32" alt="Java"/>
+  </a>
 </p>
 
-- 💬 Ask me about **UI Design.**
+---
 
-- 📫 How to reach me **discord: 5nqs**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.youtube.com/@b5rlas" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" />
-  </a>
-  <a href="https://discord.gg/3egKrJPHNg" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30" width="40" />
-  </a>
-</p>
-
-<h3 align="left">Languages:</h3>
-<p align="left">
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://www.lua.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" alt="lua" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-</p>
+<sub>UI Design / Development · B4rlas</sub>
